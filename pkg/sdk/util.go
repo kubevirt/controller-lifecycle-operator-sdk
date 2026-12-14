@@ -91,8 +91,6 @@ func MergeObject(desiredObj, currentObj client.Object, lastAppliedConfigAnnotati
 	}
 
 	preconditions := []mergepatch.PreconditionFunc{
-		mergepatch.RequireKeyUnchanged("apiVersion"),
-		mergepatch.RequireKeyUnchanged("kind"),
 		mergepatch.RequireMetadataKeyUnchanged("name"),
 	}
 
